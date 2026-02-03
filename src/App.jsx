@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { ArrowLeft, Upload } from "lucide-react";
 
 export default function FlashcardApp() {
@@ -7,6 +7,23 @@ export default function FlashcardApp() {
     const [revealLevel, setRevealLevel] = useState(0); // 0: Foreign only, 1: +Pronunciation, 2: +English
     const [started, setStarted] = useState(false);
     const [history, setHistory] = useState([]);
+    const [sessionActive, setSessionActive] = useState(false);
+
+    // Add beforeunload event listener when session is active
+    useEffect(() => {
+        const handleBeforeUnload = (e) => {
+            if (sessionActive) {
+                e.preventDefault();
+                e.returnValue = ''; // Chrome requires returnValue to be set
+            }
+        };
+
+        window.addEventListener('beforeunload', handleBeforeUnload);
+
+        return () => {
+            window.removeEventListener('beforeunload', handleBeforeUnload);
+        };
+    }, [sessionActive]);
 
     const handleFileUpload = async (event) => {
         const file = event.target.files[0];
@@ -60,6 +77,7 @@ export default function FlashcardApp() {
         setCurrentIndex(0);
         setRevealLevel(0);
         setHistory([]);
+        setSessionActive(false);
     };
 
     const startStudying = () => {
@@ -67,6 +85,7 @@ export default function FlashcardApp() {
         setCurrentIndex(0);
         setRevealLevel(0);
         setHistory([]);
+        setSessionActive(true);
     };
 
     const handleCardClick = () => {
@@ -78,11 +97,14 @@ export default function FlashcardApp() {
             setHistory([...history, { index: currentIndex, level: revealLevel }]);
             setRevealLevel(revealLevel + 1);
         } else {
-            // Move to next card
+            // Move to next card or finish session
             if (currentIndex < cards.length - 1) {
                 setHistory([...history, { index: currentIndex, level: revealLevel }]);
                 setCurrentIndex(currentIndex + 1);
                 setRevealLevel(0);
+            } else {
+                // Last card fully revealed - disable warning
+                setSessionActive(false);
             }
         }
     };
@@ -94,6 +116,14 @@ export default function FlashcardApp() {
         setCurrentIndex(lastState.index);
         setRevealLevel(lastState.level);
         setHistory(history.slice(0, -1));
+    };
+
+    const handleFinishRestart = () => {
+        setSessionActive(false); // Disable warning before resetting
+        setStarted(false);
+        setCurrentIndex(0);
+        setRevealLevel(0);
+        setHistory([]);
     };
 
     const currentCard = cards[currentIndex];
@@ -214,12 +244,7 @@ export default function FlashcardApp() {
                         (!currentCard.pronunciation && revealLevel === 1)) && (
                         <div className="mt-4 text-center">
                             <button
-                                onClick={() => {
-                                    setStarted(false);
-                                    setCurrentIndex(0);
-                                    setRevealLevel(0);
-                                    setHistory([]);
-                                }}
+                                onClick={handleFinishRestart}
                                 className="px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-medium"
                             >
                                 Finish & Restart
