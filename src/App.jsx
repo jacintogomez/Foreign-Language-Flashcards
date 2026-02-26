@@ -53,7 +53,7 @@ export default function FlashcardApp() {
                 const afterNonAscii = trimmed.substring(nonAsciiStartIndex);
                 // Match the target language characters, allowing spaces and common punctuation within
                 const nonAsciiEndMatch = afterNonAscii.match(
-                    /^[\u3040-\u309F\u30A0-\u30FF\u4e00-\u9fa5\uAC00-\uD7AF\u0E00-\u0E7F\s,，、]+/
+                    /^[\u3040-\u309F\u30A0-\u30FF\u4e00-\u9fa5\uAC00-\uD7AF\u0E00-\u0E7F\s,，、_/?[\]]+/
                 );
                 const targetLang = nonAsciiEndMatch ? nonAsciiEndMatch[0].trim() : "";
 
