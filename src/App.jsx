@@ -1,6 +1,13 @@
 import { useState, useEffect } from "react";
 import { ArrowLeft, Upload } from "lucide-react";
 
+const DICTIONARIES = [
+    { label: "Chinese", file: "/dicts/chinese.txt" },
+    { label: "Japanese", file: "/dicts/japanese.txt" },
+    { label: "Korean", file: "/dicts/korean.txt" },
+    { label: "Thai", file: "/dicts/thai.txt" },
+];
+
 export default function FlashcardApp() {
     const [cards, setCards] = useState([]);
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -8,6 +15,7 @@ export default function FlashcardApp() {
     const [started, setStarted] = useState(false);
     const [history, setHistory] = useState([]);
     const [sessionActive, setSessionActive] = useState(false);
+    const [selectedDict, setSelectedDict] = useState("");
 
     // Add beforeunload event listener when session is active
     useEffect(() => {
@@ -80,6 +88,61 @@ export default function FlashcardApp() {
         setSessionActive(false);
     };
 
+    const handleDictSelect = async (e) => {
+        const file = e.target.value;
+        setSelectedDict(file);
+        if (!file) return;
+
+        const response = await fetch(file);
+        const text = await response.text();
+        const lines = text.split("\n").filter((line) => line.trim());
+        // reuse the same parsing logic from handleFileUpload
+        const parsedCards = lines
+            .map((line) => {
+                const trimmed = line.trim();
+
+                // Accepted line input: English ForeignCharacters/Words Pronunciation
+                // Find non-ASCII characters (Chinese, Japanese, Korean, Thai, etc.)
+                // This regex matches several non-Latin scripts
+                const nonAsciiMatch = trimmed.match(
+                    /[\u3040-\u309F\u30A0-\u30FF\u4e00-\u9fa5\uAC00-\uD7AF\u0E00-\u0E7F]+/
+                );
+                if (!nonAsciiMatch) return null;
+
+                const nonAsciiStartIndex = nonAsciiMatch.index;
+
+                // Everything before non-ASCII is assumed to be English
+                const english = trimmed.substring(0, nonAsciiStartIndex).trim();
+
+                // Extract all consecutive non-ASCII characters (including spaces and punctuation between them)
+                const afterNonAscii = trimmed.substring(nonAsciiStartIndex);
+                // Match the target language characters, allowing spaces and common punctuation within
+                const nonAsciiEndMatch = afterNonAscii.match(
+                    /^[\u3040-\u309F\u30A0-\u30FF\u4e00-\u9fa5\uAC00-\uD7AF\u0E00-\u0E7F\s,，、_/?[\]]+/
+                );
+                const targetLang = nonAsciiEndMatch ? nonAsciiEndMatch[0].trim() : "";
+
+                // Everything after target language is pronunciation (Pinyin, Romaji, Romanization, RTGS, etc.)
+                // If nothing after, pronunciation will be empty string
+                const pronunciation = trimmed
+                    .substring(
+                        nonAsciiStartIndex +
+                        (nonAsciiEndMatch ? nonAsciiEndMatch[0].length : 0)
+                    )
+                    .trim();
+
+                return { english, foreignChars: targetLang, pronunciation: pronunciation };
+            })
+            .filter((card) => card !== null);
+        const shuffled = [...parsedCards].sort(() => Math.random() - 0.5);
+        setCards(shuffled);
+        setStarted(false);
+        setCurrentIndex(0);
+        setRevealLevel(0);
+        setHistory([]);
+        setSessionActive(false);
+    };
+
     const startStudying = () => {
         setStarted(true);
         setCurrentIndex(0);
@@ -137,19 +200,34 @@ export default function FlashcardApp() {
                     </h1>
 
                     <div className="space-y-4">
-                        <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:bg-gray-50 transition">
+                        {/* Preset dictionaries */}
+                        <select
+                            value={selectedDict}
+                            onChange={(e) => {
+                                handleDictSelect(e);
+                                // reset file input by clearing cards if switching sources
+                            }}
+                            className="w-full border border-gray-300 rounded-lg px-4 py-2 text-gray-700 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                        >
+                            <option value="">— Select a dictionary —</option>
+                            {DICTIONARIES.map((d) => (
+                                <option key={d.file} value={d.file}>{d.label}</option>
+                            ))}
+                        </select>
+
+                        <div className="flex items-center text-gray-400 text-sm gap-2">
+                            <hr className="flex-1 border-gray-300" />or<hr className="flex-1 border-gray-300" />
+                        </div>
+
+                        <label
+                            className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:bg-gray-50 transition"
+                            onClick={() => setSelectedDict("")}
+                        >
                             <Upload className="w-8 h-8 text-gray-400 mb-2" />
                             <span className="text-sm text-gray-600">
-                {cards.length > 0
-                    ? `${cards.length} cards loaded`
-                    : "Upload .txt file"}
-              </span>
-                            <input
-                                type="file"
-                                accept=".txt"
-                                onChange={handleFileUpload}
-                                className="hidden"
-                            />
+                                {cards.length > 0 && !selectedDict ? `${cards.length} cards loaded` : "Upload .txt file"}
+                            </span>
+                            <input type="file" accept=".txt" onChange={handleFileUpload} className="hidden" />
                         </label>
 
                         {cards.length > 0 && (
