@@ -1,0 +1,593 @@
+-ly 地 de
+0 零 líng
+1 一 yī
+10 十 shí
+2 二 èr
+3 三 sān
+4 四 sì
+5 五 wǔ
+6 六 liù
+7七 qī
+8 八 bā
+9 九 jiǔ
+A bit/kind of 有点儿 yǒu diǎn er
+ASAP 尽快 jǐn kuài
+About/regarding 关于 guān yú
+Accident 意外 yì wài
+Activities 活动 huó dòng
+Actually 其实 qí shí
+Advertisement 广告 guǎng gaò
+Affectionate/warm-hearted 热情 rè qíng
+After 以后 yǐ hòu
+Afternoon 下午 xià wǔ
+Again 再 zài
+Agree 同意 tóng yí
+Airplane 飞机 fēi jī
+Airport 机场 jī cháng
+Alcohol 酒 jiǔ
+Almost 几乎 jī hū
+Already 已经 yǐ jīng
+Also 也 yě
+Although 虽然 但是 suī rán dàn shì
+Altogether 共 gòng
+Always (you always keep…) 一直 yì zhí
+Always 总是 zǒng shì
+America 美国 měi guó
+And 和 hé
+Animal 动物 dòng wù
+Annoying (trouble) 麻烦 má fan
+Annoying 真烦 zhēn fán
+Anxious/hurried 着急 zhāo jí
+Apart from 除了 chú le
+Apologies 抱歉 baò qiàn
+App 应用 yìng yòng
+Apple 苹果 píng guǒ
+Appointment (date) 约会 yuē huì
+Approximately 大约 dà yuē
+Arrive 到 dào
+Ask for leave/time off 请假 qǐng jià
+Ask 问 wèn
+At the same time （action）一边（other action）一边 yì biàn
+At 在 zài
+Attend 参加 cān jiā
+Autumn 秋天 qiū tiān
+Bad taste (unpalatable) 难吃 nán chī
+Bad 惨 cǎn
+Bag 包 bāo
+Banana 香蕉 xiāng jiāo
+Bank 银行 yín háng
+Based on 根据 gēn jù
+Bathroom 洗手间 xǐ shoū jiān
+Be careful 小心 xiǎo xī
+Beautiful girl 美眉 měi méi
+Beautiful/pretty 漂亮 piào liang
+Because 因为 yīn wèi
+Beef 牛肉 niú roù
+Before 以前 yǐ qián
+Beginner 菜鸟 cài niǎo
+Behind 后面 hòu miàn
+Beijing 北京 běi jīng
+Believe 相信 xiāng xìn
+Bicycle 自行车 zì xíng chē
+Bird 鸟 niǎo
+Birthday 生日shēng rì
+Bitter 苦 kǔ
+Black 黑 hēi
+Blue 蓝 lán
+Boat 船 chuán
+Book 书 shū
+Bored 闷 mèn
+Boss 老板 lǎo bǎn
+Both 都 dōu
+Bottle 瓶子 píng zì
+Bowl 碗 wǎn
+Boyfriend 男朋友 nán péng yǒu
+Bread 面包 miàn bāo
+Breakfast 早饭 zaǒ fàn
+Bring 带 dài
+Broken 坏 huài
+Bus 公共汽车 gōng gòng qì chē
+Business trip 出差 chū chāi
+Busy 忙 máng
+By 被 bìe
+Cake 蛋糕 dàn gāo
+Call (phone) 打 dǎ
+Camera 照相机 zhào xiàng jī
+Can (ability) 能 néng
+Can (permission) 可以 kě yǐ
+Car 汽车 qì chē
+Care about 关心 guān xīn
+Cash 现金 xiàn jīn
+Cat 猫 māo
+Catch a cold 感冒 gǎn mào
+Cellphone 手机 shōu jī
+Chair 椅子 yǐ zì
+Chance 机会 jī huì
+Change (vary) 变化 biàn hùa
+Charge (phone) 充电 chōng diàn
+Chat 聊天 liáo tiān
+Cheap 便宜 pián yí
+Chicken 鸡肉 jī roù
+Child 孩子 hái zǐ
+China 中国 zhǒng guó
+Chinese 汉语/中文 hàn yǔ / zhōng wén
+Chopsticks 筷子 kuài zì
+Class 班 bān
+Classroom 教师jiào shì
+Clean 干净 gān jìng
+Clean-up 打扫 dǎ sǎ
+Close (location) 近 jìn
+Close 关 guān
+Clothing 衣服 yī fú
+Coffee 咖啡 kā fēi
+Collaborate 合作 hé zuò
+Colleague 同事 tóng shì
+Color 颜色 yán sè
+Come 来 lái
+Comfortable 舒服 shū fú
+Comments 评论 píng lùn
+Company (work) 公司 gōng sī
+Company 公司 gōng sī
+Computer 电脑 diàn nǎo
+Congratulations 恭喜 gōng xǐ
+Contact (in touch) 联系 lián xì
+Contract 合同 hé tóng
+Cook 做 zuò
+Cool/mild 凉快 líang kuai
+Cough 咳嗽 ké sòu
+Could 可以 kě yǐ
+Counter 柜台 guì tǎi
+Credit card 信用卡 xìn yòng kǎ
+Cross the road 过马路 guò mǎ lù
+Cry 哭 kǔ
+Culture 文化 wén huà
+Cute 可爱 kě ài
+Dance 跳舞 tiào wǔ
+Daughter 女儿 nǚ èr
+Decision 决定 jué dìng
+Degrees 度 dù
+Delayed 晚点 wǎn diǎn
+Dessert 甜点 tián diǎn
+Dictionary 词典 cí diǎn
+Didn’t expect 没想到 méi xiǎng dào
+Die 死 sǐ
+Difficult 难 nán
+Dinner 晚饭 wǎn fàn
+Disappointed 失望 shī wàng
+Discount 打折 dǎ zhé
+Discuss 商量 shāng liáng
+Discuss 谈 tán
+Do not 别 bié
+Do 做 zuò
+Doctor 医生 yī shēng
+Doesn’t matter 没关系 méi guān xì
+Dog 狗 gǒu
+Domestic 国内 guó nèi
+Don’t forget 别忘 bié wàng
+Don’t really (like) 不太_ bù tài _
+Door 门 mén
+Download 下载 xià zǎi
+Dream 做梦 zùo mèng
+Dress up 打扮 dǎ bàn
+Dress 裙子 qùn zì
+Drink 喝 hē
+Drinks 饮料 yǐn liào
+Drive 开车 kāi chē
+Driver 司机 sī jī
+Early (a little early) 早点 zǎo diǎn
+East 东 dōng
+Egg 蛋 dàn
+Elevator 电梯 diàn tī
+Email 电子邮件 diàn zǐ yóu jiàn
+Encourage 鼓励 gǔ lì
+Endure hardship 吃苦 chī kǔ
+England 英国 yīng guó
+English 英语 yīng yǔ
+Every 每 měi
+Exam 考试 kǎo shì
+Excuse me 请问 qǐng wèn
+Expensive 贵 guì
+Eye 眼睛 yǎn jīng
+Face 脸 liǎn
+Family 家人 jiā rén
+Famous 有名 yǒu míng
+Far 远 yuǎn
+Fat 胖 pàng
+Father 爸爸 bà ba
+Feel 觉得 jué de
+Fever 发烧 fā shāo
+Finally 终于 zhōng yú
+Finish (over) 完 wán
+First 第一 dì yī
+Fish 鱼 yú
+Fix 修 xiū
+Fluent 琉璃 liú lì
+Follow (online) 关注 guān zhù
+Followers 粉丝 fěn sī
+Foot 脚 jiǎo
+For (in order to) 为了 wèi le
+For the past (3 months) 过去 gùo qù
+Foreign 外国 wài guó
+Foreigner 外国人 wài guó rén
+Forgive 原谅 yuán liàng
+Fork 叉 chā
+Free (of charge) 免费的 miǎn fèi de
+Free/available 有空 yǒu kòng
+French 法语 fǎ yǔ
+Fresh 新鲜 xīn xīan
+Fridge 冰箱 bīng xiāng
+Friend 朋友 péng yǒu
+From (far from, close to) 离 lí
+From _ to 从_到 cóng dào
+From 从 cóng
+Fruit 水果 shuǐ guǒ
+Funny 好笑 hǎo xiào
+Game 游戏 yoú xì
+German 德语 dé yǔ
+Get a cab 打车 dǎ chē
+Get up 起床 qǐ chuáng
+Getting [ ]er 越来越_了 yuè lái yuè _ le
+Gift 礼物 lǐ wù
+Girlfriend 女朋友 nǚ péng yǒu
+Give up 放弃 fàng qì
+Give 给 gěi
+Give 送 sòng
+Glass 杯子 beī zì
+Glasses 眼睛 yǎn jìng
+Go home 回家 huí jiā
+Go out 出去 chū qù
+Go to work 上班 shàng bān
+Go 去 qù
+Good morning 早安/早上好zǎo ān / zǒ shàng hǎo
+Good 好 hǎo
+Goodnight 晚安 wǎn ān
+Grammar 愈发 yù fǎ
+Green 绿 lǜ
+Greet 欢迎 huān yíng
+Guest 客人 kè rén
+Hair 头发 tóu fǎ
+Hand 手 shǒu
+Handsome 帅 shuài
+Hardship/suffering 苦 kǔ
+Hat 帽子 mào zǐ
+Have a good __    __ 愉快 _ yú kuài
+Have 有 yǒu
+He/she 他/她 tā
+Head 头 tóu
+Healthy 健康 jiàn kāng
+Hello (phone) 喂 wèi
+Hello everyone 大家好 dà jiā hǎo
+Help 帮 bāng
+Here 这儿 zhù’er
+Here 这里 zhè lǐ
+Hiking 爬山 pá shān
+Home 家 jiā
+Hope 希望 xī wàng
+Horizon 天边 tiān biān
+Horse 马 mǎ
+Hospital 医院 yī yuàn
+How often 多久 duō jiǔ
+Hungry 饿 è
+Husband 丈夫 zhàng fū
+I did _ again _又_ yòu
+I 我 wǒ
+If 如果 rú guǒ
+Immediately 马上 mǎ shāng
+Important 重要 zhòng yào
+In (in British culture) 对 duì
+In front/ahead 前面 qián miàn
+Inside 里面 lǐ miàn
+Interested 兴趣 xìng qù
+International 国际 guó jì
+Interview 面试 miàn shì
+Introduce 介绍 jiè shào
+Invest 投资 tóu zī
+It 它 tā
+Jacinto 加薪多 jiā xīn duō
+Jet lag 时差 shí chā
+Job/work 工作 gōng zuò
+Juice 果汁 guǒ zhī
+Just now 刚才 gāng cái
+Just 刚 gāng
+Knife 刀 dāi
+Korea 韩国 hán guó
+Last year 去年 qù nián
+Last 上 shàng
+Late 迟到 chí dào
+Laugh 笑 xiào
+Lazy 懒 lǎn
+Learn 学习 xué xí
+Left 左边 zuǒ biān
+Leg 腿 tuǐ
+Let 让 ràng
+Let/allow 让 ràng
+Let’s (suggestion) 吧 ba
+Let’s go 走吧 zǒu ba
+Light 厕所 / 灯 cè suǒ / dēng
+Like 喜欢 xǐ huān
+Line 号线 hào xiàn
+Listen 听歌 tīng gē
+Log-in 登录 dēng lù
+Look (adjective) 看起来 kàn qǐ lái
+Look for 找 zhǎo
+Lose (weight) 瘦 shòu
+Love 爱 aì
+Luggage 行李 xíng lǐ
+Lunch 中午 zhōng wǔ
+Mainly 主要 zhǔ yào
+Major (college) 专业 zhuān yè
+Man 男人 nán rén
+Manager 经理 jīng lǐ
+Map 地图 dì tú
+Marry 结婚 jié hūn
+Mask 口罩 kǒu zhào
+Mean/meaning 意思 yì sì
+Meat 肉 roù
+Medicine 药 yǎo
+Meet 见面 jiàn miàn
+Menu 菜单 cài dān
+Milk 牛奶 niú nǎi
+Miss. 小姐 xiǎo jiě
+Misunderstand 误会 wù huì
+Moon 月亮 yuè liàng
+Morning 上午 shàng wǔ
+Most 最 zuì
+Mother 妈妈 mā mā
+Mouth 嘴 zuǐ
+Move (relocate) 搬 bān
+Movie 电影 diàn yǐng
+Mr. 先生 xiān shēng
+Museum 博物馆 bó wù guǎn
+Music 音乐 yīn yuè
+Must (_ must _) 一定 yī dìng
+My name is 我叫 wǒ jiào
+NYC 纽约 niǔ yuē
+Nearby 附近 fù jìn
+Need 需要 xū yào
+Nervous 紧张 jǐn zhāng
+Never 从来 cóng lái
+New year 新年 xīn nián
+New 新 xīn
+News 新闻 xīn wén
+Newspaper 报纸 bào zhǐ
+Next to 的旁边 de páng biān
+Next year 明年 míng nián
+Next 下 xià
+Night 晚上 wǎn shàng
+No problem (okay) 没关系 méi guān xì
+No way (that’ll happen) 没办法 méi bàn fǎ
+No 不 bù
+No 没 méi
+Noodle 面 miàn
+Noon 中午 zhōng wǔ
+North 北 běi
+Nose 鼻子 bí zǐ
+Not only _ but also _不但_，而且_ bù dàn / ér qiě
+Now 现在 xiàn zài
+Office 办公室 bàn gōng shì
+Often 经常 jīng cháng
+Ok (fine) 行 xíng
+Okay (to be okay) 还好 hái hǎo
+Older brother 哥哥 gē gē
+Older sister 姐姐 jiě jiě
+On the 一上 yī shàng
+On time (punctual) 准时 zhǔn shí
+Online 上网 shàng wáng
+Only 只要 zhǐ yào
+Open 开 kāi
+Opinion 意见 yì jiàn
+Oppose 反对 fǎn duì
+Or (alternatively/declarative) 或者 huò zhě
+Or (question) 还是 hái shì
+Other 其他 qí tā
+Others 别人 bié rén
+Outside 外面 wài miàn
+Over 结束 jié shù
+Pain 疼 téng
+Pair 双 shuāng
+Panda 熊猫 xióng māo
+Parents 爸妈 bà mā
+Park 公园 gōng yuán
+Party 派对 pài duì
+Password 密码 mì mǎ
+Performance 表演 biǎo yǎn
+Person 人 rén
+Phone 电话 diàn huà
+Photo 照片 zhào piàn
+Pickup 接 jiē
+Place 地方dì fāng
+Plan (intend) 打算 dǎ suǎn
+Plan 安排 ān pái
+Plate 盘子 pán zì
+Play 玩 wán
+Police 警察  jǐng chá
+Pork 猪肉 zhū roù
+Previous 以前 yǐ qián
+Probably 大概 dà gài
+Project 项目 xiàng mù
+Purple 紫 zǐ
+Quarter (time) 刻 kè
+RMB 人民币 rén mín bì
+Read 读 dú
+Receipt 收据 shōu jù
+Receive 収 shōu
+Recent(ly) 最近 zuì jìn
+Red 红 hóng
+Refund 退款 tuì kuǎn
+Reimburse 报销 bào xiāo
+Relax 放松 fàng sōng
+Relaxed 轻松 qīng sōng
+Remember 记得 jì de
+Remind 提醒 tí xǐng
+Reply/respond huí fù
+Request 要求 yāo qiú
+Reserve/book 订位 dìng wèi
+Responsibility 责任 zé rèn
+Rest 休息 xiū xī
+Restaurant 饭馆 fàn guǎn
+Return (items) 退货 tuì huò
+Return/reply 回 huí
+Review 复习 fù xí
+Rice 米 mǐ
+Ride 骑 qí
+Right 右边 yòu biān
+Right? 好不好？hǎo bù hǎo
+Room 房间 fáng jiān
+Running (run a step) 跑步 pǎo bù
+Safe 安全 ān quān
+Salty 咸 xián
+Satisfied/happy 满意 mǎn yì
+Saturday 星期六 xīng xī liù
+Say out loud 说出来 shuō chū lái
+Scary 可怕 kě pá
+Scenery 风景 fēng jǐng
+School 学校 xué xiào
+Scroll through 刷 shuā
+Sea 海边 hǎi biān
+Season 季节 jì jié
+Seconds 秒 miǎo
+Send 给_发 gěi _ fā
+Sentence 句子 jù zǐ
+Serious 严重 yàn zhòng
+Shanghai 上海 shàng hǎi
+Share (post) 分享 fēn xiǎng
+Shirt 衬衫 chèn shān
+Shoes 鞋子 xié zì
+Short 矮 ǎi
+Should 应该 yīng gāi
+Show (TV) 节目 jié mù
+Shower 洗澡 xǐ zǎo
+Sick 生病 shēng bìng
+Sightseeing 观光 guān guāng
+Signal (signal) 信号 xìn hào
+Signature (sign) 签名 qiān míng
+Simple 简单 jǐan dān
+Sing 唱 chàng
+Sit 坐 zuò
+Sleep 睡觉 shuì jiào
+Smart/clever 聪明 cōng míng
+Smoke (verb) 抽烟 chōu yān
+So 所以 suǒ yǐ
+Solution 办法 bàn fǎ
+Solve 解决 jiě jué
+Someone 有人 yǒu rén
+Something 东西 dōng xī
+Son 儿子 èr zǐ
+Sorry 不好意思 bù hǎo yì si
+Sorry 对不起 duì bù qǐ
+South 南 nán
+Speak 说 shuō
+Speak 说话 shuō huà
+Speak/talk 讲 jiǎng
+Special (especially) 特别 tè bié
+Spend (time) 过 guò
+Spicy 辣 là
+Spoon 勺子 sháo zì
+Sport 运动 yùn dòng
+Spring 春天 chūn tiān
+Starts at 开始 kāi shǐ
+Stay 留 liú
+Steal 偷 tōu
+Stoplight 红绿灯 hóng lǜ dēng
+Story 故事 gù shì
+Strange 奇怪 qì guài
+Street 街道 jiē dào
+Stress/pressure 压力 yā lì
+Student 学生 xué shēng
+Study 学习 xué xí
+Suddenly (unexpectedly) 突然 tū rán
+Sugar 糖 táng
+Summer 夏天 xià tiān
+Sunday 星期天/星期日 xīng xī tiān / xīng xī rì
+Supermarket 超市 chāo shì
+Support 支持 zhī chí
+Sure (definite) 确定 què dìng
+Sweet 甜 tián
+Swimming (swim a swim) 游泳 yóu yǒng
+TYVM 非常感谢 fēi chẳng gǎn xiè
+Table 桌子 zhuō zì
+Take a look 看一下 kàn yī xià
+Take care of 照顾 zhào gù
+Take/holds/carry 拿 ná
+Takeout 外卖 wài mài
+Tall 高 gāo
+Taxi 出租车 chū zū chē
+Tea 茶 chá
+Teach 教 jiào
+Teacher 老师 lǎo shī
+Television 电视 diǎn shì
+Tell 告诉 gào sù
+Temperature 温度wēn dù
+Text 短信 duǎn xìn
+Than 比 bǐ
+Thank you 谢谢 xiè xiè
+That 那 nà
+There 那儿 na’er
+There 那里 nà lǐ
+These 这些 zhè xiē
+Think (I think) 认为 rèn wéi
+Thirsty 渴 kě
+This year 今年 jīn nián
+This 这 zhè
+Time 时间 shí jiān
+Tired 累 lèi
+Together 一起 yī qǐ
+Train 火车 huǒ chē
+Tree 树 shù
+True 真 zhēn
+Try 试 shì
+Umbrella 伞 sǎn
+Under 下 xià
+Understand 了解 liǎo jiě
+Understand 明白 míng bái
+Upset 难过 nán guò
+Use 用 yòng
+Used to (accustomed/habit) 习惯 xí guàn
+Vegetables 蔬菜 shū cài
+Very 非常 fēi cháng
+Very/so _ 太_了 taì _ le
+Visit 参观 cāng guān
+Wait for 等 děng
+Walk 走路 zǒu lù
+Want 要 yào
+Want/would like to 想 xiǎng
+Wash 洗 xǐ
+Watch 手表 shǒu biǎo
+Watch/see 看 kàn
+Water 水 shuǐ
+Watermelon 西瓜 xī gūa
+WeChat 微信 wēi xìn
+Wear 穿 chuān / 逮着 dài zhāo
+Weekend 周末 zhōu mò
+Welcome 欢迎 huān yíng
+West 西 xī
+When 什么时候 shén me shí hòu
+Where 哪里 nǎ lǐ
+White 白 bái
+Who 谁 shéi
+Whose 谁的 shéi de
+Why 为什么 wèi shén me
+Wife 妻子 qī zǐ
+Wind 风 fēng
+Winter 冬天 dōng tiān
+With 跟 gēn
+Woman 女人 nǚ rén
+Workout/exercise 锻炼 duàn liàn
+World 世界 shì jiè
+Worried about … 为_担心 wéi _ dān xīn
+Write 写 xiě
+Wrong 错 cuò
+Yellow 黄 huáng
+Yes [repeat verb]
+Yes/right 对 duì
+Yesterday 昨天 zuó tiān
+You (formal) 您 nín
+You 你 nǐ
+Younger brother 弟弟 dì dì
+Younger sister 妹妹 mèi mei
+You’re welcome 不客气 bù kè qì
+[future tense marker] 会 huì
+[minutes prefix] 分 fēn
+[past tense marker]  了 le
+[question marker] 吗 ma
+[x] years old 才_岁 cái _ suì

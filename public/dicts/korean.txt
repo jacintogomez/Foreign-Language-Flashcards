@@ -1,0 +1,21 @@
+Bag 가방
+Big 큰
+Close
+Door 문
+Go 가
+Grandfather 할아버지
+Hot 더
+Neighborhood 동네
+Often 자주
+Really 정말
+Today 오늘
+Where 어디에
+Window 창문
+With 같이
+[-]and/with marker 하고
+[-]location marker 에 / 에서
+[-]object marker 을 / 를
+[-]possessive marker 의
+[-]subject marker 이 / 가
+[-]time marker 에
+[-]topic marker 은 / 는
