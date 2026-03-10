@@ -209,7 +209,7 @@ export default function FlashcardApp() {
                             }}
                             className="w-full border border-gray-300 rounded-lg px-4 py-2 text-gray-700 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-400"
                         >
-                            <option value="">— Select a dictionary —</option>
+                            <option value="">— Select pre-loaded dictionary —</option>
                             {DICTIONARIES.map((d) => (
                                 <option key={d.file} value={d.file}>{d.label}</option>
                             ))}
