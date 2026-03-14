@@ -10,12 +10,16 @@
 7七 qī
 8 八 bā
 9 九 jiǔ
+A bit embarrassed 不太好意思 bù tài hǎo yì si
 A bit/kind of 有点儿 yǒu diǎn er
 ASAP 尽快 jǐn kuài
+About myself/oneself 关于自己 guān yú zì jǐ
 About/regarding 关于 guān yú
+Abs 腹肌 fù jī
 Accident 意外 yì wài
 Activities 活动 huó dòng
-Actually 其实 qí shí
+Actually (genuinely) 其实 qí shí
+Adjust/adapt 适应 shì yìng
 Advertisement 广告 guǎng gaò
 Affectionate/warm-hearted 热情 rè qíng
 After 以后 yǐ hòu
@@ -51,6 +55,8 @@ At the same time （action）一边（other action）一边 yì biàn
 At 在 zài
 Attend 参加 cān jiā
 Autumn 秋天 qiū tiān
+Average/ordinary 普通 pǔ tōng
+Baby (lover) 宝贝 bǎo bèi
 Bad taste (unpalatable) 难吃 nán chī
 Bad 惨 cǎn
 Bag 包 bāo
@@ -68,6 +74,7 @@ Beginner 菜鸟 cài niǎo
 Behind 后面 hòu miàn
 Beijing 北京 běi jīng
 Believe 相信 xiāng xìn
+Benefit 好处 hǎo chù
 Bicycle 自行车 zì xíng chē
 Bird 鸟 niǎo
 Birthday 生日shēng rì
@@ -75,6 +82,7 @@ Bitter 苦 kǔ
 Black 黑 hēi
 Blue 蓝 lán
 Boat 船 chuán
+Body 身 shēn
 Book 书 shū
 Bored 闷 mèn
 Boss 老板 lǎo bǎn
@@ -105,12 +113,15 @@ Chair 椅子 yǐ zì
 Chance 机会 jī huì
 Change (vary) 变化 biàn hùa
 Charge (phone) 充电 chōng diàn
+Charming 迷人 mí rén
 Chat 聊天 liáo tiān
 Cheap 便宜 pián yí
+Chengdu 成都 chéng dū
 Chicken 鸡肉 jī roù
 Child 孩子 hái zǐ
 China 中国 zhǒng guó
 Chinese 汉语/中文 hàn yǔ / zhōng wén
+Chongqing 重庆 chóng qìng
 Chopsticks 筷子 kuài zì
 Class 班 bān
 Classroom 教师jiào shì
@@ -129,8 +140,9 @@ Comments 评论 píng lùn
 Company (work) 公司 gōng sī
 Company 公司 gōng sī
 Computer 电脑 diàn nǎo
+Conditions/environment 环境 huán jìng
 Congratulations 恭喜 gōng xǐ
-Contact (in touch) 联系 lián xì
+Contact (in touch/connect) 联系 lián xì
 Contract 合同 hé tóng
 Cook 做 zuò
 Cool/mild 凉快 líang kuai
@@ -145,9 +157,11 @@ Cute 可爱 kě ài
 Dance 跳舞 tiào wǔ
 Daughter 女儿 nǚ èr
 Decision 决定 jué dìng
+Definitely 肯定 kěn dìng
 Degrees 度 dù
 Delayed 晚点 wǎn diǎn
 Dessert 甜点 tián diǎn
+Dialogue/communicate 对话 duì huà
 Dictionary 词典 cí diǎn
 Didn’t expect 没想到 méi xiǎng dào
 Die 死 sǐ
@@ -176,13 +190,16 @@ Drive 开车 kāi chē
 Driver 司机 sī jī
 Early (a little early) 早点 zǎo diǎn
 East 东 dōng
+Easy 容易 róng yì
+Economy 环境 jīng jì
 Egg 蛋 dàn
 Elevator 电梯 diàn tī
 Email 电子邮件 diàn zǐ yóu jiàn
 Encourage 鼓励 gǔ lì
-Endure hardship 吃苦 chī kǔ
+Endure hardship/suffer 吃苦 chī kǔ
 England 英国 yīng guó
 English 英语 yīng yǔ
+Estimate 估计 gū jì
 Every 每 měi
 Exam 考试 kǎo shì
 Excuse me 请问 qǐng wèn
@@ -194,6 +211,7 @@ Famous 有名 yǒu míng
 Far 远 yuǎn
 Fat 胖 pàng
 Father 爸爸 bà ba
+Feasible 可行 kě xíng
 Feel 觉得 jué de
 Fever 发烧 fā shāo
 Finally 终于 zhōng yú
@@ -213,7 +231,7 @@ Forgive 原谅 yuán liàng
 Fork 叉 chā
 Free (of charge) 免费的 miǎn fèi de
 Free/available 有空 yǒu kòng
-French 法语 fǎ yǔ
+French (language) 法语 fǎ yǔ
 Fresh 新鲜 xīn xīan
 Fridge 冰箱 bīng xiāng
 Friend 朋友 péng yǒu
@@ -223,7 +241,7 @@ From 从 cóng
 Fruit 水果 shuǐ guǒ
 Funny 好笑 hǎo xiào
 Game 游戏 yoú xì
-German 德语 dé yǔ
+German (language) 德语 dé yǔ
 Get a cab 打车 dǎ chē
 Get up 起床 qǐ chuáng
 Getting [ ]er 越来越_了 yuè lái yuè _ le
@@ -243,7 +261,8 @@ Good 好 hǎo
 Goodnight 晚安 wǎn ān
 Grammar 愈发 yù fǎ
 Green 绿 lǜ
-Greet 欢迎 huān yíng
+Guangdong 广东 guǎng đồng
+Guangzhou 广州 guǎng zhōu
 Guest 客人 kè rén
 Hair 头发 tóu fǎ
 Hand 手 shǒu
@@ -262,6 +281,7 @@ Here 这儿 zhù’er
 Here 这里 zhè lǐ
 Hiking 爬山 pá shān
 Home 家 jiā
+Hong Kong 香港 xiāng gǎng
 Hope 希望 xī wàng
 Horizon 天边 tiān biān
 Horse 马 mǎ
@@ -276,9 +296,11 @@ Immediately 马上 mǎ shāng
 Important 重要 zhòng yào
 In (in British culture) 对 duì
 In front/ahead 前面 qián miàn
+Information 信息 xìn xī
 Inside 里面 lǐ miàn
 Interested 兴趣 xìng qù
 International 国际 guó jì
+Intersection/junction/crossing 路口 lù kǒu
 Interview 面试 miàn shì
 Introduce 介绍 jiè shào
 Invest 投资 tóu zī
@@ -296,20 +318,22 @@ Last 上 shàng
 Late 迟到 chí dào
 Laugh 笑 xiào
 Lazy 懒 lǎn
-Learn 学习 xué xí
+Leave 离开 lí kāi
 Left 左边 zuǒ biān
 Leg 腿 tuǐ
-Let 让 ràng
 Let/allow 让 ràng
 Let’s (suggestion) 吧 ba
 Let’s go 走吧 zǒu ba
 Light 厕所 / 灯 cè suǒ / dēng
+Like this/ so/ in this way 如此 rú cǐ
 Like 喜欢 xǐ huān
 Line 号线 hào xiàn
 Listen 听歌 tīng gē
 Log-in 登录 dēng lù
 Look (adjective) 看起来 kàn qǐ lái
 Look for 找 zhǎo
+Looking forward to (anticipating) 期待 qī dài
+Looks/appearance (of a person) 长相 zhǎng xiàng
 Lose (weight) 瘦 shòu
 Love 爱 aì
 Luggage 行李 xíng lǐ
@@ -339,9 +363,11 @@ Movie 电影 diàn yǐng
 Mr. 先生 xiān shēng
 Museum 博物馆 bó wù guǎn
 Music 音乐 yīn yuè
-Must (_ must _) 一定 yī dìng
+Must (belief/determination) 一定 yī dìng
+Must (obligation) 必须 bì xū
 My name is 我叫 wǒ jiào
 NYC 纽约 niǔ yuē
+Nanjing 南京 nán jīng
 Nearby 附近 fù jìn
 Need 需要 xū yào
 Nervous 紧张 jǐn zhāng
@@ -352,7 +378,6 @@ News 新闻 xīn wén
 Newspaper 报纸 bào zhǐ
 Next to 的旁边 de páng biān
 Next year 明年 míng nián
-Next 下 xià
 Night 晚上 wǎn shàng
 No problem (okay) 没关系 méi guān xì
 No way (that’ll happen) 没办法 méi bàn fǎ
@@ -366,6 +391,7 @@ Not only _ but also _不但_，而且_ bù dàn / ér qiě
 Now 现在 xiàn zài
 Office 办公室 bàn gōng shì
 Often 经常 jīng cháng
+Oh 哦 ó
 Ok (fine) 行 xíng
 Okay (to be okay) 还好 hái hǎo
 Older brother 哥哥 gē gē
@@ -383,6 +409,7 @@ Other 其他 qí tā
 Others 别人 bié rén
 Outside 外面 wài miàn
 Over 结束 jié shù
+Own (my own) 自己 zì jǐ
 Pain 疼 téng
 Pair 双 shuāng
 Panda 熊猫 xióng māo
@@ -394,6 +421,7 @@ Performance 表演 biǎo yǎn
 Person 人 rén
 Phone 电话 diàn huà
 Photo 照片 zhào piàn
+Physical strength 强壮 qiáng zhuàng
 Pickup 接 jiē
 Place 地方dì fāng
 Plan (intend) 打算 dǎ suǎn
@@ -401,7 +429,10 @@ Plan 安排 ān pái
 Plate 盘子 pán zì
 Play 玩 wán
 Police 警察  jǐng chá
+Population 人口 réa kǒu
 Pork 猪肉 zhū roù
+Pouring rain 大暴雨 dà bào yǔ
+Praise/compliment 夸奖 kuā jiǎng
 Previous 以前 yǐ qián
 Probably 大概 dà gài
 Project 项目 xiàng mù
@@ -415,6 +446,8 @@ Recent(ly) 最近 zuì jìn
 Red 红 hóng
 Refund 退款 tuì kuǎn
 Reimburse 报销 bào xiāo
+Relationship 关系 guān xì
+Relatively/pretty (softener) 比较 bǐ jiào
 Relax 放松 fàng sōng
 Relaxed 轻松 qīng sōng
 Remember 记得 jì de
@@ -425,6 +458,7 @@ Reserve/book 订位 dìng wèi
 Responsibility 责任 zé rèn
 Rest 休息 xiū xī
 Restaurant 饭馆 fàn guǎn
+Resume [CV] 简历 jiǎn lì
 Return (items) 退货 tuì huò
 Return/reply 回 huí
 Review 复习 fù xí
@@ -432,12 +466,16 @@ Rice 米 mǐ
 Ride 骑 qí
 Right 右边 yòu biān
 Right? 好不好？hǎo bù hǎo
+Romantic relationship 恋爱 liàn ài
 Room 房间 fáng jiān
 Running (run a step) 跑步 pǎo bù
+Rush 赶 gǎn
 Safe 安全 ān quān
 Salty 咸 xián
+Same (used as “also” or equally) 同样 tóng yàng
 Satisfied/happy 满意 mǎn yì
 Saturday 星期六 xīng xī liù
+Say goodbye 告别 gào bié
 Say out loud 说出来 shuō chū lái
 Scary 可怕 kě pá
 Scenery 风景 fēng jǐng
@@ -446,11 +484,14 @@ Scroll through 刷 shuā
 Sea 海边 hǎi biān
 Season 季节 jì jié
 Seconds 秒 miǎo
+Self-discipline 自律 zì lǚ
 Send 给_发 gěi _ fā
+Sensitive 敏感 mǐng gǎn
 Sentence 句子 jù zǐ
 Serious 严重 yàn zhòng
 Shanghai 上海 shàng hǎi
 Share (post) 分享 fēn xiǎng
+Shenzhen 深圳 shēn zhèn
 Shirt 衬衫 chèn shān
 Shoes 鞋子 xié zì
 Short 矮 ǎi
@@ -486,6 +527,7 @@ Spoon 勺子 sháo zì
 Sport 运动 yùn dòng
 Spring 春天 chūn tiān
 Starts at 开始 kāi shǐ
+Status/condition 状态 zhuàng tài
 Stay 留 liú
 Steal 偷 tōu
 Stoplight 红绿灯 hóng lǜ dēng
@@ -493,8 +535,9 @@ Story 故事 gù shì
 Strange 奇怪 qì guài
 Street 街道 jiē dào
 Stress/pressure 压力 yā lì
+Strong 强 qiáng
 Student 学生 xué shēng
-Study 学习 xué xí
+Study/learn 学习 xué xí
 Suddenly (unexpectedly) 突然 tū rán
 Sugar 糖 táng
 Summer 夏天 xià tiān
@@ -504,7 +547,7 @@ Support 支持 zhī chí
 Sure (definite) 确定 què dìng
 Sweet 甜 tián
 Swimming (swim a swim) 游泳 yóu yǒng
-TYVM 非常感谢 fēi chẳng gǎn xiè
+TYVM 非常感谢 fēi chǎng gǎn xiè
 Table 桌子 zhuō zì
 Take a look 看一下 kàn yī xià
 Take care of 照顾 zhào gù
@@ -525,6 +568,7 @@ That 那 nà
 There 那儿 na’er
 There 那里 nà lǐ
 These 这些 zhè xiē
+Thing/matter/affair 事情 shì qíng
 Think (I think) 认为 rèn wéi
 Thirsty 渴 kě
 This year 今年 jīn nián
@@ -533,17 +577,20 @@ Time 时间 shí jiān
 Tired 累 lèi
 Together 一起 yī qǐ
 Train 火车 huǒ chē
+Trait/quality 品质 pǐn zhí
 Tree 树 shù
 True 真 zhēn
 Try 试 shì
+Um, uh-huh, mm [acknowledgement] 嗯 ńg
 Umbrella 伞 sǎn
-Under 下 xià
+Under/next 下 xià
 Understand 了解 liǎo jiě
 Understand 明白 míng bái
 Upset 难过 nán guò
 Use 用 yòng
 Used to (accustomed/habit) 习惯 xí guàn
 Vegetables 蔬菜 shū cài
+Very (more formal) 十分 shí fēn
 Very 非常 fēi cháng
 Very/so _ 太_了 taì _ le
 Visit 参观 cāng guān
@@ -575,8 +622,11 @@ Woman 女人 nǚ rén
 Workout/exercise 锻炼 duàn liàn
 World 世界 shì jiè
 Worried about … 为_担心 wéi _ dān xīn
+Wow 哇 wa
 Write 写 xiě
 Wrong 错 cuò
+Wuhan 武汉 wǔ hàn
+Xi’an 西安 xī ān
 Yellow 黄 huáng
 Yes [repeat verb]
 Yes/right 对 duì
